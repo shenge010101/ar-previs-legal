@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — AR Previz / AR 掌上片场</title>
+  <style>
+    :root { color-scheme: dark light; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; line-height: 1.7; }
+    h1, h2 { line-height: 1.3; }
+    .meta { opacity: 0.7; font-size: 0.92rem; }
+    hr { margin: 36px 0; opacity: 0.25; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — AR Previz</h1>
+  <p class="meta">Effective Date: December 2, 2026 · Developer: Pengchong Lin · Bundle ID: com.pengchonglin.arprevis</p>
+
+  <h2>1. Summary</h2>
+  <p><strong>AR Previz</strong> is an offline, on-device augmented reality filmmaking and 3D previsualization tool. We do not require an account, and we do not collect, transmit, sell, or share personal data, camera footage, human segmentation masks, or spatial depth data.</p>
+
+  <h2>2. Camera, ARKit, Human Segmentation &amp; Depth Data</h2>
+  <p>AR Previz requests Camera access (<code>NSCameraUsageDescription</code>) solely to detect real-world floors or tabletops, align virtual 3D actors, props, vehicles, and cameras in real time, and render mixed-reality (MR) previsualization frames. When you manually enable Foreground Occlusion, ARKit human segmentation (stencil/depth) and, on LiDAR-equipped devices, scene environment depth are processed strictly on-device in GPU memory for real-time foreground occlusion compositing and discarded immediately. Camera frames, segmentation masks, and depth maps are never uploaded to external servers and never used for face recognition or TrueDepth biometric profiling.</p>
+
+  <h2>3. Microphone &amp; Audio</h2>
+  <p>AR Previz does not request Microphone permission and does not record audio.</p>
+
+  <h2>4. Photos Library (Add-Only)</h2>
+  <p>When you explicitly choose to save a recorded or exported previsualization video to your system Photos library, AR Previz requests <strong>Add-Only</strong> Photos permission (<code>NSPhotoLibraryAddUsageDescription</code>). The app never reads, scans, or accesses your existing photos or videos.</p>
+
+  <h2>5. Local Storage, Exports &amp; External Workflows</h2>
+  <p>All sets, animation timelines, camera paths, and exported files (MP4/MOV videos, optional mask/skeleton videos, 16-bit virtual depth PNG sequences, and camera metadata) are stored locally inside the app container on your device (accessible via the iOS Files app). Sharing or sending exported files to external apps or third-party AI video tools is an external workflow initiated solely at your discretion via the iOS Share Sheet or Files app.</p>
+
+  <h2>6. No Tracking, No Ads, No Third-Party Analytics</h2>
+  <p>AR Previz does not include advertising SDKs, cross-app tracking (IDFA), or third-party behavioral analytics.</p>
+
+  <h2>7. Contact</h2>
+  <p>If you have questions about this Privacy Policy, please contact the developer at <a href="mailto:bandlin@126.com">bandlin@126.com</a>.</p>
+
+  <hr>
+
+  <h1>隐私政策 — AR 掌上片场（AR Previz）</h1>
+  <p class="meta">生效日期：2026年12月2日 · 开发者：Pengchong Lin · Bundle ID：com.pengchonglin.arprevis</p>
+
+  <h2>一、总体声明</h2>
+  <p><strong>AR 掌上片场（AR Previz）</strong>是一款纯本机运行的 AR 影视分镜与 3D 预演工具。本应用无需注册登录，不收集、不上传、不出售也不向任何第三方共享您的个人数据、相机画面、人体分割数据或空间深度数据。</p>
+
+  <h2>二、相机、ARKit 人体分割与深度数据说明</h2>
+  <p>本应用申请相机权限（<code>NSCameraUsageDescription</code>）仅用于实时识别真实桌面或地面、摆放虚拟角色/道具/机位以及完成实景（MR）合成预览。仅当您手动开启「前景遮挡」开关时，本应用才会在设备本地调用 ARKit 人体分割（模板与人体深度）以及支持 LiDAR 机型的环境深度，在显存中实时完成前景遮挡合成并立即丢弃。所有相机画面、人体分割与深度信息绝不上传至任何服务器，也不用于人脸识别或生物特征采集。</p>
+
+  <h2>三、麦克风与音频</h2>
+  <p>本应用不申请麦克风权限，不录制声音。</p>
+
+  <h2>四、系统相册权限（仅添加）</h2>
+  <p>仅当您主动将录制或导出的分镜视频保存到系统「照片」时，本应用才会请求「仅添加照片」权限（<code>NSPhotoLibraryAddUsageDescription</code>），绝不读取或访问您相册中的任何已有照片或视频。</p>
+
+  <h2>五、本地存储、导出与外部流程</h2>
+  <p>您的片场工程、角色路径、机位记录和导出文件（MP4/MOV 视频、可选黑白遮罩视频、骨骼图视频、16 位虚拟深度 PNG 序列及机位元数据）均保存在设备本地沙盒内（可通过系统「文件」App 访问）。App 内不含任何 AI 换人换景或云端推理功能；如您将导出文件分享或送入第三方工具进行后期处理，属于您在 App 外部自主发起的操作。</p>
+
+  <h2>六、无追踪、无广告、无第三方统计</h2>
+  <p>本应用不含任何广告 SDK、跨应用广告追踪（IDFA）或第三方统计分析组件。</p>
+
+  <h2>七、联系方式</h2>
+  <p>如对本隐私政策有任何疑问，请联系开发者：<a href="mailto:bandlin@126.com">bandlin@126.com</a>。</p>
+</body>
+</html>
